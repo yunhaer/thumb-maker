@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yunhaer.github.io/thumb-maker/sitemap.xml
+Sitemap: https://yunhaer.com/thumb-maker/sitemap.xml

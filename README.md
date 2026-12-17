@@ -3,9 +3,9 @@
 유튜브 16:9, 쇼츠·릴스 9:16, 블로그 1:1, 카드뉴스 4:5, OG 배너까지 — 굵은 한글 제목·외곽선·그림자·형광펜·배지를 얹어 **10초 만에 고화질 PNG·WebP·JPG**로 저장하는 무료 정적 웹도구입니다.
 **로그인·워터마크·서버 업로드가 없고**, 모든 합성은 브라우저 Canvas 안에서만 실행됩니다. 수익화 웹도구 6호이며, GitHub Pages에 그대로 올릴 수 있는 단일 HTML 구성입니다.
 
-- 배포 예정 주소: **https://yunhaer.github.io/thumb-maker/** (2026-12-16 제작·검증 완료, 배포는 별도)
-- 개인정보처리방침: https://yunhaer.github.io/thumb-maker/privacy.html
-- 이전 도구: [1호 주식 평단가·양도세 계산기](https://yunhaer.github.io/stock-calc/) · [2호 CB·유상증자 희석 시뮬레이터](https://yunhaer.github.io/dilution-sim/) · [3호 이미지 용량 압축·리사이즈](https://yunhaer.github.io/image-tools/) · [4호 AI 화질 업스케일러](https://yunhaer.github.io/ai-upscaler/) · [5호 PDF 도구](https://yunhaer.github.io/pdf-tools/)
+- 배포 예정 주소: **https://yunhaer.com/thumb-maker/** (2026-12-16 제작·검증 완료, 배포는 별도)
+- 개인정보처리방침: https://yunhaer.com/thumb-maker/privacy.html
+- 이전 도구: [1호 주식 평단가·양도세 계산기](https://yunhaer.com/stock-calc/) · [2호 CB·유상증자 희석 시뮬레이터](https://yunhaer.com/dilution-sim/) · [3호 이미지 용량 압축·리사이즈](https://yunhaer.com/image-tools/) · [4호 AI 화질 업스케일러](https://yunhaer.com/ai-upscaler/) · [5호 PDF 도구](https://yunhaer.com/pdf-tools/)
 
 ## 파일
 
@@ -133,7 +133,7 @@ python3 web-tools/thumb-maker-tests/run_browser_test.py # 실제 Chromium: 템�
 ## 배포
 
 GitHub Pages 저장소 `yunhaer/thumb-maker`의 루트에 이 폴더의 파일 6개를 올리고 `Settings → Pages → Branch main / (root)`를 켜면 됩니다.
-`canonical`, `og:url`, `og:image`, `sitemap.xml`, `robots.txt` 모두 `https://yunhaer.github.io/thumb-maker/` 기준으로 맞춰져 있습니다.
+`canonical`, `og:url`, `og:image`, `sitemap.xml`, `robots.txt` 모두 `https://yunhaer.com/thumb-maker/` 기준으로 맞춰져 있습니다.
 
 ## 주의
 
